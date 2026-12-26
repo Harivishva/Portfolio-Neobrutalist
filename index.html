@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hari Vishva | Software Engineering Student, AI & IoT</title>
+    <meta name="description" content="Portfolio of Hari Vishva, an Integrated M.Tech Software Engineering student at VIT Vellore building full-stack, applied AI and embedded hardware projects.">
+    <meta name="theme-color" content="#0e0b1f">
+    <link rel="icon" type="image/png" href="Assets/mylogo-small.png">
+    <link rel="preload" as="image" href="Assets/cutout.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&family=Schibsted+Grotesk:wght@400..900&family=Tektur:wght@600..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // The opening clip plays once per visit, and only when the page starts at the top. Add ?intro to the address to see it again.
+        try {
+            if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !location.hash && (/[?&]intro/.test(location.search) || !sessionStorage.getItem("intro"))) document.documentElement.classList.add("intro");
+        } catch (error) { }
+    </script>
+    <script src="script.js" defer></script>
+    <script src="models.js" defer></script>
+    <script src="intro.js" defer></script>
+    <script src="stage.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#projects">Skip to projects</a>
+    <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <header class="nav">
+        <div class="wrap">
+            <a class="logo" href="#top" aria-label="Hari Vishva, back to top"><b aria-hidden="true">HV</b><span>Hari Vishva</span></a>
+            <nav id="nav-links" class="nav-links" aria-label="Main">
+                <i class="marker" aria-hidden="true"></i>
+                <a href="#projects">Projects</a>
+                <a href="#hackathons">Hackathons</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+                <a href="#profiles">Profiles</a>
+            </nav>
+            <a class="hire" href="#contact">Hire me</a>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="wrap">
+                <h1>Hari Vishva</h1>
+                <div class="hero-text">
+                    <p class="lead">Software engineering student at VIT Vellore. I build AI that sees and listens, and devices that keep working when the internet doesn't.</p>
+                    <p class="actions"><a class="btn" href="#projects">Explore my projects</a><a class="btn plain" href="#contact">Get in touch</a></p>
+                </div>
+                <!-- The opening clip: it types itself full screen, then settles here -->
+                <div class="terminal" id="terminal" aria-hidden="true">
+                    <p class="bar">hari@portfolio</p>
+                    <div class="screen">
+                        <p class="cmd"><b>$</b> <span>whoami</span></p>
+                        <p class="out">Hari Vishva<br>Software engineering student, VIT Vellore</p>
+                        <p class="cmd"><b>$</b> <span>cat now.txt</span></p>
+                        <p class="out now"><span>building</span><span>AI tools and embedded devices</span><span>member of</span><span>The Electronics Club, VIT</span><span>open to</span><span>internships and hackathon teams</span></p>
+                        <p class="cmd"><b>$</b> <span>open portfolio</span></p>
+                        <p class="out load"><i></i></p>
+                    </div>
+                </div>
+                <div class="stage burst" data-scene="robot" data-tone="robot" data-pad="#c9ff3b"><canvas aria-hidden="true"></canvas></div>
+                <ul class="wins box" aria-label="Best results">
+                    <li><a href="#hackathons"><strong>5th place</strong><span>The Next G.D. Naidu Challenge, ₹25,000</span></a></li>
+                    <li><a href="#hackathons"><strong>Offline finalist</strong><span>Dexathon, Sathyabama Institute</span></a></li>
+                    <li><a href="#hackathons"><strong>All India Rank 116</strong><span>Nexus AI Quiz Ignite 2026</span></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+            <div class="wrap">
+                <div class="heading">
+                    <h2 id="projects-title">Projects</h2>
+                    <div class="controls">
+                        <p id="count" aria-live="polite">1 of 8</p>
+                        <button class="btn plain" type="button" id="prev">Previous</button>
+                        <button class="btn" type="button" id="next">Next</button>
+                    </div>
+                </div>
+                <ul class="deck box" id="deck" aria-label="Projects">
+                    <li class="slide open" id="visionpath" data-bg="#57d9ff" style="--tone: #57d9ff">
+                        <button class="spine" type="button" aria-expanded="true"><span>VisionPath-AI</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="monitor" data-tone="vision"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>VisionPath-AI</h3>
+                            <p>An emergency-room intake assistant. It watches and listens through an ordinary webcam and microphone, then drafts a structured summary for staff to review. Safety rules flag urgent symptoms and quote the exact evidence. It is a prototype, not a diagnostic device.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Offline finalist, Dexathon</dd></div>
+                                <div><dt>Built with</dt><dd>Python, FastAPI, Next.js, MediaPipe, Whisper</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://github.com/Harivishva/VisionPath-AI" target="_blank" rel="noopener" aria-label="VisionPath-AI source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/visionpath.webp" data-shot="VisionPath-AI intake screen with face tracking, live transcript and alerts"><img src="Assets/visionpath.webp" width="1280" height="720" alt="VisionPath-AI intake screen with face tracking, live transcript and alerts" loading="lazy"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>478</strong><span>face points tracked live</span></li><li><strong>2</strong><span>inputs: camera and microphone</span></li><li><strong>0</strong><span>recordings saved to disk</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="silent-sos" data-bg="#ff7d5c" style="--tone: #ff7d5c">
+                        <button class="spine" type="button" aria-expanded="false"><span>Silent SOS</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="pin" data-tone="sos"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>Silent SOS</h3>
+                            <p>Tap a hidden sensor three times and it sends your live location to a paired phone, so you never have to take the phone out. I solved false alarms in software by measuring how long each tap lasts.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>5th place and ₹25,000, The Next G.D. Naidu Challenge</dd></div>
+                                <div><dt>Built with</dt><dd>ESP32, C++, GPS, Bluetooth, OLED</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://github.com/Harivishva/Silent-SOS-Device" target="_blank" rel="noopener" aria-label="Silent SOS source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/silent-sos.webp" data-shot="Silent SOS prototype in its three states: safe, armed with a countdown, and SOS sent"><img src="Assets/silent-sos.webp" width="1280" height="934" alt="Silent SOS prototype in its three states: safe, armed with a countdown, and SOS sent" loading="lazy" style="object-position: 50% 52%"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>3</strong><span>taps raise the alarm</span></li><li><strong>10 s</strong><span>to cancel a false alarm</span></li><li><strong>10 min</strong><span>of live location updates</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="dependensee" data-bg="#b8a0ff" style="--tone: #b8a0ff">
+                        <button class="spine" type="button" aria-expanded="false"><span>DependenSee</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="graph" data-tone="graph"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>DependenSee</h3>
+                            <p>See what breaks before it breaks. DependenSee draws a project's packages as an interactive graph and simulates how one failure spreads. I wrote the graph algorithms from scratch. The live demo can take a minute to wake up.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Data Structures & Algorithms course project</dd></div>
+                                <div><dt>Built with</dt><dd>React, TypeScript, FastAPI, SQLite, Cytoscape.js</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://dependensee.onrender.com/" target="_blank" rel="noopener" aria-label="DependenSee live demo">Live demo</a><a class="btn plain" href="https://github.com/Harivishva/DependenSee" target="_blank" rel="noopener" aria-label="DependenSee source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/dependensee.webp" data-shot="DependenSee failure simulator showing how a failed debug package affects four others"><img src="Assets/dependensee.webp" width="1280" height="650" alt="DependenSee failure simulator showing how a failed debug package affects four others" loading="lazy"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>16</strong><span>algorithms and structures, hand-written</span></li><li><strong>4</strong><span>ways to lay out the graph</span></li><li><strong>2</strong><span>report formats, PDF and JSON</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="resilimesh" data-bg="#a5ea52" style="--tone: #a5ea52">
+                        <button class="spine" type="button" aria-expanded="false"><span>ResiliMesh</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="mountain" data-tone="mesh"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>ResiliMesh</h3>
+                            <p>Flood and landslide warnings for places with no internet. Sensor nodes pass readings along by LoRa radio to a dashboard that runs on the rescue team's own ESP32.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Built at INNOHACK 2.0, VIT</dd></div>
+                                <div><dt>Built with</dt><dd>ESP32, LoRa, C++, Arduino</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://github.com/Harivishva/ResiliMesh" target="_blank" rel="noopener" aria-label="ResiliMesh source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/resilimesh-node.webp" data-shot="ResiliMesh sensor node on a breadboard, wired to its sensors"><img src="Assets/resilimesh-node.webp" width="675" height="1200" alt="ResiliMesh sensor node on a breadboard, wired to its sensors" loading="lazy" style="object-position: 50% 78%"><span aria-hidden="true">View</span></a><a class="photo" href="Assets/resilimesh-table.webp" data-shot="ResiliMesh nodes connected to three laptops during testing"><img src="Assets/resilimesh-table.webp" width="800" height="600" alt="ResiliMesh nodes connected to three laptops during testing" loading="lazy" style="object-position: 50% 70%"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>3</strong><span>ESP32 nodes in a relay</span></li><li><strong>5</strong><span>sensors for water and land</span></li><li><strong>0</strong><span>internet connection needed</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="sign-glove" data-bg="#ff9ddf" style="--tone: #ff9ddf">
+                        <button class="spine" type="button" aria-expanded="false"><span>Sign Language Glove</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="hand" data-tone="glove"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>Sign Language Glove</h3>
+                            <p>Five flex sensors and a motion sensor read each sign, a machine-learning model recognises the word, and a language model turns the words into a full sentence.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>IEEE SSCS Arduino Contest 2026</dd></div>
+                                <div><dt>Built with</dt><dd>ESP32, MPU6050, machine learning, LLM</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7527041950227636224/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Sign Language Glove">LinkedIn post</a><a class="btn plain" href="#hackathons">See the event</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/glove-hand.webp" data-shot="Sign Language Glove worn on a hand, with its sensors, controller and small display"><img src="Assets/glove-hand.webp" width="978" height="1200" alt="Sign Language Glove worn on a hand, with its sensors, controller and small display" loading="lazy" style="object-position: 50% 60%"><span aria-hidden="true">View</span></a><a class="photo" href="Assets/glove-screen.webp" data-shot="The glove display reading: I need help pls"><img src="Assets/glove-screen.webp" width="800" height="646" alt="The glove display reading: I need help pls" loading="lazy"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>5</strong><span>flex sensors, one a finger</span></li><li><strong>6</strong><span>axes of hand movement</span></li><li><strong>2</strong><span>AI models, gesture and language</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="echolocate" data-bg="#7fa5ff" style="--tone: #7fa5ff">
+                        <button class="spine" type="button" aria-expanded="false"><span>Echolocate</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="room" data-tone="echo"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>Echolocate</h3>
+                            <p>A wearable that helps visually impaired people move around indoors without GPS. Ultrasonic sensors find obstacles and stairs, and vibration points the way.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Built at AASHAV 2026</dd></div>
+                                <div><dt>Built with</dt><dd>Ultrasonic sensors, MPU6050, TinyML, haptics</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7500087077829672960/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Echolocate">LinkedIn post</a><a class="btn plain" href="#hackathons">See the event</a></p>
+                        </article>
+                        <div class="foot"><ul class="facts"><li><strong>3</strong><span>kinds of sensor</span></li><li><strong>0</strong><span>GPS or beacons needed</span></li><li><strong>4</strong><span>people on the team</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="nexgrade" data-bg="#ffb637" style="--tone: #ffb637">
+                        <button class="spine" type="button" aria-expanded="false"><span>NexGrade</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="grades" data-tone="grade"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>NexGrade</h3>
+                            <p>GPA and CGPA calculators with a target planner for VIT students. Everything is worked out on your own device, so grades are never uploaded.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Live web app</dd></div>
+                                <div><dt>Built with</dt><dd>JavaScript, HTML, CSS, Three.js</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://nexgrade.netlify.app/" target="_blank" rel="noopener" aria-label="NexGrade live demo">Live demo</a><a class="btn plain" href="https://github.com/Harivishva/NexGrade" target="_blank" rel="noopener" aria-label="NexGrade source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><div class="photos"><a class="photo" href="Assets/nexgrade.webp" data-shot="NexGrade home page with its GPA calculator"><img src="Assets/nexgrade.webp" width="1280" height="668" alt="NexGrade home page with its GPA calculator" loading="lazy"><span aria-hidden="true">View</span></a></div><ul class="facts"><li><strong>3</strong><span>tools: GPA, CGPA and target</span></li><li><strong>10</strong><span>point VIT grade scale</span></li><li><strong>0</strong><span>grades uploaded</span></li></ul></div>
+                        </div>
+                    </li>
+                    <li class="slide" id="bili-fair" data-bg="#ffe04a" style="--tone: #ffe04a">
+                        <button class="spine" type="button" aria-expanded="false"><span>BiLi-Fair</span></button>
+                        <div class="panel">
+                        <div class="stage grid" data-scene="cot" data-tone="bili"><canvas aria-hidden="true"></canvas></div>
+                        <article>
+                            <h3>BiLi-Fair</h3>
+                            <p>A low-cost, offline hood that estimates a newborn's bilirubin from skin and eye readings, corrected for skin tone.</p>
+                            <dl>
+                                <div><dt>Highlight</dt><dd>Hardware design</dd></div>
+                                <div><dt>Built with</dt><dd>KiCad, SolidWorks</dd></div>
+                            </dl>
+                            <p class="actions"><a class="btn" href="https://github.com/Harivishva/BiLi-Fair" target="_blank" rel="noopener" aria-label="BiLi-Fair source code">Source code</a></p>
+                        </article>
+                        <div class="foot"><ul class="facts"><li><strong>2</strong><span>readings, skin and eye</span></li><li><strong>3D</strong><span>hood modelled in SolidWorks</span></li><li><strong>0</strong><span>internet connection needed</span></li></ul></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="hackathons" id="hackathons">
+            <div class="wrap">
+                <div class="heading"><h2>Hackathons and competitions</h2></div>
+                <div class="stage dots" data-scene="trophy" data-tone="trophy"><canvas aria-hidden="true"></canvas></div>
+                <table class="box">
+                    <thead><tr><th scope="col">Result</th><th scope="col">Event</th><th scope="col">Project and post</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">5th place, ₹25,000</th><td><strong>The Next G.D. Naidu Challenge</strong>Personal safety device prototype</td><td><a href="#silent-sos">Silent SOS</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7483829493393149953/" target="_blank" rel="noopener" aria-label="My LinkedIn post about The Next G.D. Naidu Challenge, July 2026">My post, Jul 2026</a></td></tr>
+                        <tr><th scope="row">Offline finalist</th><td><strong>Dexathon</strong>Sathyabama Institute, Chennai. Team of four</td><td><a href="#visionpath">VisionPath-AI</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7525600547966619648/" target="_blank" rel="noopener" aria-label="My LinkedIn post about Dexathon, November 2026">My post, Nov 2026</a></td></tr>
+                        <tr><th scope="row">All India Rank 116</th><td><strong>Nexus AI Quiz Ignite 2026</strong>Nexus with Unstop. Scored 15 out of 15</td><td><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7488153378246651904/" target="_blank" rel="noopener" aria-label="My LinkedIn post about the Nexus AI Quiz, July 2026">My post, Jul 2026</a></td></tr>
+                        <tr><th scope="row">Working prototype</th><td><strong>INNOHACK 2.0</strong>VIT Vellore. Team Fluxion</td><td><a href="#resilimesh">ResiliMesh</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7496810936201052160/" target="_blank" rel="noopener" aria-label="My LinkedIn post about INNOHACK 2.0, August 2026">My post, Aug 2026</a></td></tr>
+                        <tr><th scope="row">Working prototype</th><td><strong>AASHAV 2026, The Hope</strong>National hackathon by SIMATS Engineering. Team Fluxion</td><td><a href="#echolocate">Echolocate</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7500087077829672960/" target="_blank" rel="noopener" aria-label="My LinkedIn post about AASHAV 2026, August 2026">My post, Aug 2026</a></td></tr>
+                        <tr><th scope="row">Contest entry</th><td><strong>IEEE SSCS Arduino Contest 2026</strong>IEEE Solid-State Circuits Society. Team entry</td><td><a href="#sign-glove">Sign Language Glove</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7527041950227636224/" target="_blank" rel="noopener" aria-label="My LinkedIn post about the Sign Language Glove, November 2026">My post, Nov 2026</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="wrap">
+                <div class="heading"><h2>Skills</h2></div>
+                <div class="chip">
+                    <div class="side soft">
+                        <h3>Software</h3>
+                        <ul>
+                            <li><b>Python</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>TypeScript</b><a href="#dependensee">DependenSee</a></li>
+                            <li><b>JavaScript</b><a href="#nexgrade">NexGrade</a></li>
+                            <li><b>C++</b><a href="#silent-sos">Silent SOS</a></li>
+                            <li><b>Java</b></li>
+                            <li><b>React</b><a href="#dependensee">DependenSee</a></li>
+                            <li><b>Next.js</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>FastAPI</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>SQLite</b><a href="#dependensee">DependenSee</a></li>
+                            <li><b>Git and GitHub</b><a href="#profiles">My GitHub</a></li>
+                        </ul>
+                    </div>
+                    <div class="die">
+                        <div class="stage grid" data-scene="chip" data-tone="chip" data-pad="#c9ff3b"><canvas aria-hidden="true"></canvas></div>
+                        <p aria-hidden="true">Hari Vishva</p>
+                    </div>
+                    <div class="side hard">
+                        <h3>AI and hardware</h3>
+                        <ul>
+                            <li><b>OpenCV</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>MediaPipe</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>Whisper</b><a href="#visionpath">VisionPath-AI</a></li>
+                            <li><b>TinyML</b><a href="#echolocate">Echolocate</a></li>
+                            <li><b>ESP32</b><a href="#silent-sos">Silent SOS</a></li>
+                            <li><b>Arduino</b><a href="#resilimesh">ResiliMesh</a></li>
+                            <li><b>LoRa radio</b><a href="#resilimesh">ResiliMesh</a></li>
+                            <li><b>GPS and Bluetooth</b><a href="#silent-sos">Silent SOS</a></li>
+                            <li><b>MPU6050 sensor</b><a href="#echolocate">Echolocate</a></li>
+                            <li><b>KiCad</b><a href="#bili-fair">BiLi-Fair</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="certs">
+                    <h3>Certificates</h3>
+                    <ul>
+                        <li><a class="box" href="https://www.coursera.org/account/accomplishments/specialization/EZNJIW1ZQQFQ" target="_blank" rel="noopener"><strong>Google AI</strong><span>Google on Coursera, May 2026</span></a></li>
+                        <li><a class="box" href="https://www.guvi.in/share-certificate/490L7Q1l978m58WN7M" target="_blank" rel="noopener"><strong>JavaScript</strong><span>HCL GUVI, May 2026</span></a></li>
+                        <li><a class="box" href="https://www.guvi.in/share-certificate/j1554722ewSs9G7f35" target="_blank" rel="noopener"><strong>HTML & CSS</strong><span>HCL GUVI, July 2025</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="wrap">
+                <div class="heading"><h2>About me</h2></div>
+                <div class="stage burst" data-scene="badge" data-tone="badge"><canvas aria-hidden="true"></canvas></div>
+                <div class="story box">
+                    <p class="lead">I like problems where software has to deal with the real world: a patient describing symptoms, a river rising where there is no signal, or one broken package taking down a whole project.</p>
+                    <p>I learn by building, usually with a team and a deadline. That has taken me from web apps to computer vision, speech processing and sensor networks. Next, I want to keep building useful things alongside experienced engineers.</p>
+                    <ul class="roles">
+                        <li><h3>Junior Core, <br>The Electronics Club</h3><p>VIT Vellore <br>January 2026 to present</p></li>
+                        <li><h3>Integrated M.Tech, <br>Software Engineering</h3><p>VIT Vellore, second year <br>2025 to present</p></li>
+                        <li><h3>Looking for</h3><p>Internships in software, AI <br>or embedded systems</p></li>
+                        <li><h3>Based in</h3><p>Tiruvannamalai, <br>Tamil Nadu, India</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="profiles" id="profiles">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Find me online</h2>
+                    <div class="stage peek" data-scene="robot" data-tone="peek" data-peek><canvas aria-hidden="true"></canvas></div>
+                </div>
+
+                <article class="window box linkedin">
+                    <h3 class="bar">LinkedIn <span>in/hari-vishva-s</span></h3>
+                    <div class="page" tabindex="0" role="region" aria-label="LinkedIn profile and posts">
+                        <img class="cover" src="Assets/linkedin-cover.webp" width="580" height="191" alt="" loading="lazy">
+                        <div class="who">
+                            <img src="Assets/linkedin-photo.webp" width="96" height="96" alt="Hari Vishva at The Next G.D. Naidu Challenge" loading="lazy">
+                            <p class="name">Hari Vishva S</p>
+                            <p>Integrated M.Tech Software Engineering Student @ VIT Vellore | Front-end Developer | Building Real-world Projects | Arduino and Smart Solutions Enthusiast</p>
+                            <p class="counts"><span><b>297</b> followers</span><span><b>288</b> connections</span></p>
+                        </div>
+                        <h4>Posts</h4>
+                        <ul class="feed">
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527041950227636224/" target="_blank" rel="noopener"><span class="when">November 2026</span><span class="said">Every voice deserves to be heard. What if technology could help make that possible without speaking a single word?</span><span class="tag">Sign Language Glove</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7525600547966619648/" target="_blank" rel="noopener"><span class="when">November 2026</span><span class="said">Tackling ER Intake Crises with Ambient AI: Our Dexathon Journey with VisionPath AI</span><span class="tag">VisionPath-AI</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7500087077829672960/" target="_blank" rel="noopener"><span class="when">August 2026</span><span class="said">Glad to have been part of AASHAV 2026, The Hope, a National Level Hackathon organized by SIMATS Engineering, as a member of Team Fluxion.</span><span class="tag">Echolocate</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7498063811229331457/" target="_blank" rel="noopener"><span class="when">August 2026</span><span class="said">Introducing NexGrade: Academic Calculations, Simplified.</span><span class="tag">NexGrade</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7496810936201052160/" target="_blank" rel="noopener"><span class="when">August 2026</span><span class="said">What if disaster alerts could reach rescue teams even when the internet is down?</span><span class="tag">ResiliMesh</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7488153378246651904/" target="_blank" rel="noopener"><span class="when">July 2026</span><span class="said">Perfect Score of 15/15, achieving All India Rank (AIR) 116 in Nexus AI Quiz Ignite 2026</span><span class="tag">Nexus AI Quiz</span></a></li>
+                                <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7483829493393149953/" target="_blank" rel="noopener"><span class="when">July 2026</span><span class="said">I'm excited to share that I Secured 5th place and won ₹25,000 at The Next G.D. Naidu Challenge!</span><span class="tag">Silent SOS</span></a></li>
+                        </ul>
+                    </div>
+                    <a class="btn" href="https://www.linkedin.com/in/hari-vishva-s/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+                </article>
+
+                <article class="window box github">
+                    <h3 class="bar">GitHub <span>Harivishva</span></h3>
+                    <div class="page" tabindex="0" role="region" aria-label="GitHub profile and repositories">
+                        <div class="who">
+                            <img src="Assets/mylogo-small.png" width="96" height="96" alt="" loading="lazy">
+                            <p class="name">Hari Vishva</p>
+                            <p class="counts"><span><b id="gh-repos">13</b> repositories</span><span><b>91</b> contributions in 12 months</span></p>
+                        </div>
+                        <figure>
+                            <svg class="year" viewBox="0 0 376 96" role="img" aria-label="Contribution calendar, June to December 2026"><rect x="0" y="0" width="12" height="12"/><rect x="0" y="14" width="12" height="12"/><rect x="0" y="28" width="12" height="12"/><rect x="0" y="42" width="12" height="12"/><rect x="0" y="56" width="12" height="12"/><rect x="0" y="70" width="12" height="12"/><rect x="0" y="84" width="12" height="12" class="l1"/><rect x="14" y="0" width="12" height="12" class="l2"/><rect x="14" y="14" width="12" height="12" class="l1"/><rect x="14" y="28" width="12" height="12"/><rect x="14" y="42" width="12" height="12"/><rect x="14" y="56" width="12" height="12"/><rect x="14" y="70" width="12" height="12"/><rect x="14" y="84" width="12" height="12"/><rect x="28" y="0" width="12" height="12" class="l1"/><rect x="28" y="14" width="12" height="12"/><rect x="28" y="28" width="12" height="12"/><rect x="28" y="42" width="12" height="12"/><rect x="28" y="56" width="12" height="12"/><rect x="28" y="70" width="12" height="12"/><rect x="28" y="84" width="12" height="12"/><rect x="42" y="0" width="12" height="12"/><rect x="42" y="14" width="12" height="12"/><rect x="42" y="28" width="12" height="12"/><rect x="42" y="42" width="12" height="12"/><rect x="42" y="56" width="12" height="12" class="l1"/><rect x="42" y="70" width="12" height="12" class="l1"/><rect x="42" y="84" width="12" height="12"/><rect x="56" y="0" width="12" height="12"/><rect x="56" y="14" width="12" height="12"/><rect x="56" y="28" width="12" height="12"/><rect x="56" y="42" width="12" height="12"/><rect x="56" y="56" width="12" height="12"/><rect x="56" y="70" width="12" height="12"/><rect x="56" y="84" width="12" height="12"/><rect x="70" y="0" width="12" height="12"/><rect x="70" y="14" width="12" height="12"/><rect x="70" y="28" width="12" height="12"/><rect x="70" y="42" width="12" height="12" class="l1"/><rect x="70" y="56" width="12" height="12"/><rect x="70" y="70" width="12" height="12"/><rect x="70" y="84" width="12" height="12"/><rect x="84" y="0" width="12" height="12"/><rect x="84" y="14" width="12" height="12"/><rect x="84" y="28" width="12" height="12"/><rect x="84" y="42" width="12" height="12"/><rect x="84" y="56" width="12" height="12"/><rect x="84" y="70" width="12" height="12"/><rect x="84" y="84" width="12" height="12"/><rect x="98" y="0" width="12" height="12"/><rect x="98" y="14" width="12" height="12"/><rect x="98" y="28" width="12" height="12"/><rect x="98" y="42" width="12" height="12"/><rect x="98" y="56" width="12" height="12"/><rect x="98" y="70" width="12" height="12"/><rect x="98" y="84" width="12" height="12"/><rect x="112" y="0" width="12" height="12"/><rect x="112" y="14" width="12" height="12"/><rect x="112" y="28" width="12" height="12"/><rect x="112" y="42" width="12" height="12"/><rect x="112" y="56" width="12" height="12" class="l2"/><rect x="112" y="70" width="12" height="12"/><rect x="112" y="84" width="12" height="12"/><rect x="126" y="0" width="12" height="12"/><rect x="126" y="14" width="12" height="12"/><rect x="126" y="28" width="12" height="12" class="l3"/><rect x="126" y="42" width="12" height="12"/><rect x="126" y="56" width="12" height="12"/><rect x="126" y="70" width="12" height="12"/><rect x="126" y="84" width="12" height="12"/><rect x="140" y="0" width="12" height="12"/><rect x="140" y="14" width="12" height="12"/><rect x="140" y="28" width="12" height="12"/><rect x="140" y="42" width="12" height="12"/><rect x="140" y="56" width="12" height="12"/><rect x="140" y="70" width="12" height="12"/><rect x="140" y="84" width="12" height="12"/><rect x="154" y="0" width="12" height="12" class="l1"/><rect x="154" y="14" width="12" height="12"/><rect x="154" y="28" width="12" height="12"/><rect x="154" y="42" width="12" height="12"/><rect x="154" y="56" width="12" height="12"/><rect x="154" y="70" width="12" height="12"/><rect x="154" y="84" width="12" height="12"/><rect x="168" y="0" width="12" height="12"/><rect x="168" y="14" width="12" height="12"/><rect x="168" y="28" width="12" height="12"/><rect x="168" y="42" width="12" height="12"/><rect x="168" y="56" width="12" height="12"/><rect x="168" y="70" width="12" height="12"/><rect x="168" y="84" width="12" height="12"/><rect x="182" y="0" width="12" height="12"/><rect x="182" y="14" width="12" height="12"/><rect x="182" y="28" width="12" height="12"/><rect x="182" y="42" width="12" height="12"/><rect x="182" y="56" width="12" height="12" class="l1"/><rect x="182" y="70" width="12" height="12"/><rect x="182" y="84" width="12" height="12"/><rect x="196" y="0" width="12" height="12"/><rect x="196" y="14" width="12" height="12"/><rect x="196" y="28" width="12" height="12"/><rect x="196" y="42" width="12" height="12"/><rect x="196" y="56" width="12" height="12"/><rect x="196" y="70" width="12" height="12"/><rect x="196" y="84" width="12" height="12"/><rect x="210" y="0" width="12" height="12"/><rect x="210" y="14" width="12" height="12"/><rect x="210" y="28" width="12" height="12"/><rect x="210" y="42" width="12" height="12"/><rect x="210" y="56" width="12" height="12"/><rect x="210" y="70" width="12" height="12"/><rect x="210" y="84" width="12" height="12"/><rect x="224" y="0" width="12" height="12"/><rect x="224" y="14" width="12" height="12"/><rect x="224" y="28" width="12" height="12"/><rect x="224" y="42" width="12" height="12"/><rect x="224" y="56" width="12" height="12"/><rect x="224" y="70" width="12" height="12"/><rect x="224" y="84" width="12" height="12"/><rect x="238" y="0" width="12" height="12"/><rect x="238" y="14" width="12" height="12" class="l1"/><rect x="238" y="28" width="12" height="12"/><rect x="238" y="42" width="12" height="12"/><rect x="238" y="56" width="12" height="12" class="l1"/><rect x="238" y="70" width="12" height="12"/><rect x="238" y="84" width="12" height="12"/><rect x="252" y="0" width="12" height="12" class="l1"/><rect x="252" y="14" width="12" height="12" class="l1"/><rect x="252" y="28" width="12" height="12"/><rect x="252" y="42" width="12" height="12"/><rect x="252" y="56" width="12" height="12"/><rect x="252" y="70" width="12" height="12"/><rect x="252" y="84" width="12" height="12"/><rect x="266" y="0" width="12" height="12"/><rect x="266" y="14" width="12" height="12"/><rect x="266" y="28" width="12" height="12"/><rect x="266" y="42" width="12" height="12"/><rect x="266" y="56" width="12" height="12"/><rect x="266" y="70" width="12" height="12" class="l1"/><rect x="266" y="84" width="12" height="12"/><rect x="280" y="0" width="12" height="12"/><rect x="280" y="14" width="12" height="12" class="l1"/><rect x="280" y="28" width="12" height="12"/><rect x="280" y="42" width="12" height="12"/><rect x="280" y="56" width="12" height="12"/><rect x="280" y="70" width="12" height="12"/><rect x="280" y="84" width="12" height="12" class="l1"/><rect x="294" y="0" width="12" height="12"/><rect x="294" y="14" width="12" height="12"/><rect x="294" y="28" width="12" height="12"/><rect x="294" y="42" width="12" height="12"/><rect x="294" y="56" width="12" height="12"/><rect x="294" y="70" width="12" height="12"/><rect x="294" y="84" width="12" height="12" class="l4"/><rect x="308" y="0" width="12" height="12"/><rect x="308" y="14" width="12" height="12"/><rect x="308" y="28" width="12" height="12"/><rect x="308" y="42" width="12" height="12"/><rect x="308" y="56" width="12" height="12"/><rect x="308" y="70" width="12" height="12"/><rect x="308" y="84" width="12" height="12"/><rect x="322" y="0" width="12" height="12" class="l4"/><rect x="322" y="14" width="12" height="12"/><rect x="322" y="28" width="12" height="12"/><rect x="322" y="42" width="12" height="12"/><rect x="322" y="56" width="12" height="12"/><rect x="322" y="70" width="12" height="12"/><rect x="322" y="84" width="12" height="12"/><rect x="336" y="0" width="12" height="12"/><rect x="336" y="14" width="12" height="12"/><rect x="336" y="28" width="12" height="12"/><rect x="336" y="42" width="12" height="12"/><rect x="336" y="56" width="12" height="12"/><rect x="336" y="70" width="12" height="12"/><rect x="336" y="84" width="12" height="12"/><rect x="350" y="0" width="12" height="12"/><rect x="350" y="14" width="12" height="12"/><rect x="350" y="28" width="12" height="12"/><rect x="350" y="42" width="12" height="12"/><rect x="350" y="56" width="12" height="12"/><rect x="350" y="70" width="12" height="12"/><rect x="350" y="84" width="12" height="12"/><rect x="364" y="0" width="12" height="12"/><rect x="364" y="14" width="12" height="12" class="l3"/><rect x="364" y="28" width="12" height="12"/><rect x="364" y="42" width="12" height="12"/><rect x="364" y="56" width="12" height="12"/><rect x="364" y="70" width="12" height="12"/><rect x="364" y="84" width="12" height="12" class="l1"/></svg>
+                            <figcaption>June to December 2026</figcaption>
+                        </figure>
+                        <h4>Repositories</h4>
+                        <ul class="repos">
+                                <li><a href="https://github.com/Harivishva/DependenSee" target="_blank" rel="noopener"><strong>DependenSee</strong><span data-repo="DependenSee">Python</span></a></li>
+                                <li><a href="https://github.com/Harivishva/VisionPath-AI" target="_blank" rel="noopener"><strong>VisionPath-AI</strong><span data-repo="VisionPath-AI">Python</span></a></li>
+                                <li><a href="https://github.com/Harivishva/ResiliMesh" target="_blank" rel="noopener"><strong>ResiliMesh</strong><span data-repo="ResiliMesh">C++</span></a></li>
+                                <li><a href="https://github.com/Harivishva/Silent-SOS-Device" target="_blank" rel="noopener"><strong>Silent-SOS-Device</strong><span data-repo="Silent-SOS-Device">C++</span></a></li>
+                                <li><a href="https://github.com/Harivishva/NexGrade" target="_blank" rel="noopener"><strong>NexGrade</strong><span data-repo="NexGrade">HTML</span></a></li>
+                                <li><a href="https://github.com/Harivishva/BiLi-Fair" target="_blank" rel="noopener"><strong>BiLi-Fair</strong><span data-repo="BiLi-Fair">Hardware</span></a></li>
+                        </ul>
+                    </div>
+                    <a class="btn" href="https://github.com/Harivishva" target="_blank" rel="noopener">See my code</a>
+                </article>
+
+                <article class="window box instagram">
+                    <h3 class="bar">Instagram <span>hurrywishvaa.8</span></h3>
+                    <div class="page">
+                        <div class="who">
+                            <img src="Assets/image.webp" width="96" height="96" alt="Hari Vishva taking a mirror photo" loading="lazy">
+                            <p class="name">hurrywishvaa.8</p>
+                            <p class="counts"><span><b>366</b> followers</span><span><b>462</b> following</span></p>
+                        </div>
+                        <div class="locked">
+                            <svg viewBox="0 0 120 130" aria-hidden="true"><path d="M32 62V42a28 28 0 0 1 56 0v20" fill="none" stroke="#0e0b1f" stroke-width="20"/><path d="M32 62V42a28 28 0 0 1 56 0v20" fill="none" stroke="#fff" stroke-width="10"/><path d="M12 58h96v64H12z" fill="#c9ff3b" stroke="#0e0b1f" stroke-width="6"/><path d="M60 78v22" stroke="#0e0b1f" stroke-width="12"/></svg>
+                            <p><strong>This account is private</strong>Send a follow request to see photos and videos.</p>
+                        </div>
+                    </div>
+                    <a class="btn" href="https://www.instagram.com/hurrywishvaa.8/" target="_blank" rel="noopener">Follow on Instagram</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Let's build something</h2>
+                    <p>Have an internship, a hackathon team or an idea? Send me a message, or email me directly.</p>
+                </div>
+            <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                <input type="hidden" name="form-name" value="contact">
+                <input type="hidden" name="subject" value="New portfolio message (%{submissionId})">
+                <p hidden><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="field wide">
+                    <label for="type">What is it about?</label>
+                    <select name="type" id="type">
+                        <option selected>Internship Opportunity</option>
+                        <option>Project Collaboration</option>
+                        <option>Hackathon/Competition</option>
+                        <option>Web Development Project</option>
+                        <option>College/Academic Discussion</option>
+                        <option>Technical Support</option>
+                        <option>General Inquiry</option>
+                    </select>
+                </div>
+                <div class="field wide">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button class="btn" type="submit">Send message</button>
+            </form>
+                <div class="reach">
+                    <div class="stage dots" data-scene="rocket" data-tone="rocket"><canvas aria-hidden="true"></canvas></div>
+                    <dl class="box">
+                        <div><dt>Email</dt><dd><a href="mailto:harivishva008@gmail.com">harivishva008@gmail.com</a></dd></div>
+                        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/hari-vishva-s/" target="_blank" rel="noopener">hari-vishva-s</a></dd></div>
+                        <div><dt>Location</dt><dd>Tiruvannamalai, Tamil Nadu, India</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <p>© 2026 Hari Vishva</p>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <dialog class="shot box" id="shot">
+        <p class="bar"><span></span><button type="button">Close</button></p>
+        <img alt="">
+    </dialog>
+    <div id="successAlert" class="toast" role="status">
+        <span>Message sent. Thanks for reaching out, I'll get back to you soon.</span>
+        <button type="button" aria-label="Close" onclick="closeAlert(this)">✕</button>
+    </div>
+    <div id="failureAlert" class="toast failed" role="alert">
+        <span>Your message wasn't sent. Please try again, or email me instead.</span>
+        <button type="button" aria-label="Close" onclick="closeAlert(this)">✕</button>
+    </div>
